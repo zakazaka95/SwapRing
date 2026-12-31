@@ -1,0 +1,28 @@
+{
+  "contract": "SwapRing",
+  "failures": 0,
+  "passed": 12,
+  "scope": "Local unit tests with deterministic model fixtures",
+  "sha256": {
+    "SwapRing.py": "eeaa0f8634cf2b555bcc38849baf8f04b94d296015dc584d0f4bddcb817ff789",
+    "check_tests.py": "2b9a74cc8798e9cec179e3352bafb9692a0d6d1194089b427635c790eb3c699d",
+    "example.json": "65360dd199a4501c247a2c33fe353dba6f9f5d9e427aff73a64a93de1a263b7a",
+    "local_demo.py": "d19436762d6a6a738c2bc9a277e3561295b7c568e4a94dd23f9d55e8e09d71f3",
+    "test_contract.py": "008a102d27db6591b1ef1f1cd46c84081249de0776d5a020f448f2c8107d69dd"
+  },
+  "skips": 0,
+  "tests": [
+    "test_contract.SwapRingTests.test_a_tail_reconsiders_after_a_cycle_leaves",
+    "test_contract.SwapRingTests.test_all_skipped_keep_their_seats",
+    "test_contract.SwapRingTests.test_complete_prompt_or_reject_before_model_call",
+    "test_contract.SwapRingTests.test_duplicate_members_and_bad_preferences",
+    "test_contract.SwapRingTests.test_five_members_twenty_pairs_fit_without_truncation",
+    "test_contract.SwapRingTests.test_malformed_and_missing_ballots_never_commit",
+    "test_contract.SwapRingTests.test_no_blocking_coalition_for_all_three_member_preferences",
+    "test_contract.SwapRingTests.test_no_proxy_signature_or_changed_terms",
+    "test_contract.SwapRingTests.test_reproducible_walkthrough",
+    "test_contract.SwapRingTests.test_unanimous_acceptance_and_pinned_allocation",
+    "test_contract.SwapRingTests.test_validator_rebuilds_labels_and_commitment",
+    "test_contract.SwapRingTests.test_withdrawal_cancels_before_last_acceptance"
+  ]
+}

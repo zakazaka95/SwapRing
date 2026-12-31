@@ -1,0 +1,165 @@
+{
+  "calls": [
+    {
+      "actor": "owner",
+      "arguments": [
+        "[\"0x2222222222222222222222222222222222222222\",\"0x3333333333333333333333333333333333333333\"]",
+        "[{\"slot\":\"Block printing workshop. All printing materials supplied.\",\"needs\":\"A ceramics workshop with clay included.\",\"rank\":[2,1]},{\"slot\":\"Ceramics workshop. Clay is included.\",\"needs\":\"A bookbinding workshop with paper included.\",\"rank\":[2]},{\"slot\":\"Bookbinding workshop. Paper included.\",\"needs\":\"A block printing workshop with printing materials supplied.\",\"rank\":[0]}]"
+      ],
+      "method": "open_ring",
+      "readback_sha256": "9feefcc33f77a1bebf4a630fa0205c91600673e54c87d33e70e4b52f8badd27d",
+      "return_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "verified": {
+        "signed": [
+          0
+        ],
+        "status": "INVITING"
+      }
+    },
+    {
+      "actor": "peer",
+      "arguments": [
+        0,
+        "959530102f190c79fd22dc51720d0186655b6f60112d8f90a924288b1287d9f6",
+        true
+      ],
+      "method": "respond",
+      "readback_sha256": "472e7ea661d64912efacf95a6282bb28cbd73e3f622d0eb559fb35a1d03956b0",
+      "return_sha256": "37e1a250ce3c3ce54e7fc5aca92f2ea4a9133a8ca5643e7504d6286379be9362",
+      "verified": {
+        "signed": [
+          0,
+          1
+        ],
+        "status": "INVITING"
+      }
+    },
+    {
+      "actor": "guest",
+      "arguments": [
+        0,
+        "959530102f190c79fd22dc51720d0186655b6f60112d8f90a924288b1287d9f6",
+        true
+      ],
+      "method": "respond",
+      "readback_sha256": "20cd816b1c6e4c72cb9ad87b5e9ef62ea877a9d22ad40fb835c47127628f9ccf",
+      "return_sha256": "cb9fd9b152f8afac38a6efa176c7d695d7b767baaca3786cdf91aeb047a92cc6",
+      "verified": {
+        "report.rounds.0.cycles": [
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "report.seats": [
+          1,
+          2,
+          0
+        ],
+        "signed": [
+          0,
+          1,
+          2
+        ],
+        "status": "CLEARED"
+      }
+    }
+  ],
+  "contract": "SwapRing",
+  "final_readback": {
+    "locked": {
+      "chain": 61997,
+      "contract": "0x4444444444444444444444444444444444444444",
+      "id": 0,
+      "members": [
+        "0x1111111111111111111111111111111111111111",
+        "0x2222222222222222222222222222222222222222",
+        "0x3333333333333333333333333333333333333333"
+      ],
+      "owner": "0x1111111111111111111111111111111111111111",
+      "peer": "0x2222222222222222222222222222222222222222",
+      "roster": [
+        {
+          "needs": "A ceramics workshop with clay included.",
+          "rank": [
+            2,
+            1
+          ],
+          "slot": "Block printing workshop. All printing materials supplied."
+        },
+        {
+          "needs": "A bookbinding workshop with paper included.",
+          "rank": [
+            2
+          ],
+          "slot": "Ceramics workshop. Clay is included."
+        },
+        {
+          "needs": "A block printing workshop with printing materials supplied.",
+          "rank": [
+            0
+          ],
+          "slot": "Bookbinding workshop. Paper included."
+        }
+      ],
+      "schema": "SwapRing/1"
+    },
+    "report": {
+      "ballot": {
+        "binding": "959530102f190c79fd22dc51720d0186655b6f60112d8f90a924288b1287d9f6",
+        "labels": {
+          "M0S1": "FIT",
+          "M0S2": "SKIP",
+          "M1S2": "FIT",
+          "M2S0": "FIT"
+        },
+        "prompt_bytes": 1001,
+        "prompt_sha256": "c69333405be04318c85b894939b5401acc8df5549ccc9a29fe706059023814e4"
+      },
+      "rounds": [
+        {
+          "choices": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "seats": [
+        1,
+        2,
+        0
+      ]
+    },
+    "result_hash": "8f266b5d886631fee1cb4d87cd7f7ee3b0d76b6b3c46ca59e6705a5b8f147f57",
+    "ring_hash": "959530102f190c79fd22dc51720d0186655b6f60112d8f90a924288b1287d9f6",
+    "signed": [
+      0,
+      1,
+      2
+    ],
+    "status": "CLEARED"
+  },
+  "fixture_sha256": "65360dd199a4501c247a2c33fe353dba6f9f5d9e427aff73a64a93de1a263b7a",
+  "model_calls": 2,
+  "scope": "LOCAL ONLY. Synthetic addresses and fixed classifications. No chain or live model.",
+  "source_sha256": "eeaa0f8634cf2b555bcc38849baf8f04b94d296015dc584d0f4bddcb817ff789",
+  "view": "get_round"
+}

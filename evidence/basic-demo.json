@@ -1,0 +1,435 @@
+{
+  "name": "SwapRing",
+  "sourceSha256": "eeaa0f8634cf2b555bcc38849baf8f04b94d296015dc584d0f4bddcb817ff789",
+  "fixtureSha256": "65360dd199a4501c247a2c33fe353dba6f9f5d9e427aff73a64a93de1a263b7a",
+  "chainId": 61997,
+  "transactions": {
+    "deployment": {
+      "hash": "0x224e063d1bf59e6369b5af488b47ae7f0c8fbc71cd7919dff23ac7ef1803402a",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x224e063d1bf59e6369b5af488b47ae7f0c8fbc71cd7919dff23ac7ef1803402a",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x7F602F6D2BFbfe55C0d85761eD09b6CADb8e398a",
+      "recipient": "0x851Ea55a8dA809b396C71C850A14d79eC36244b4",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:27:12.962541+00:00"
+    },
+    "step-1-open_ring": {
+      "hash": "0xe1a5ecfb69ff9a92e935adb21a9673f347baca6da19460642ed217aa3b7f2e83",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xe1a5ecfb69ff9a92e935adb21a9673f347baca6da19460642ed217aa3b7f2e83",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x7F602F6D2BFbfe55C0d85761eD09b6CADb8e398a",
+      "recipient": "0x851Ea55a8dA809b396C71C850A14d79eC36244b4",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:27:47.163414+00:00"
+    },
+    "step-2-respond": {
+      "hash": "0x0d061366d98cbb647a2b1f740c5fa7eb22d65a750e3437658867a949a60bb5bd",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x0d061366d98cbb647a2b1f740c5fa7eb22d65a750e3437658867a949a60bb5bd",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0x0f45E2683636b2D866c14209D786e0E41c414735",
+      "recipient": "0x851Ea55a8dA809b396C71C850A14d79eC36244b4",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:28:29.882137+00:00"
+    },
+    "step-3-respond": {
+      "hash": "0x575d6c926b1d7148f30f01ca99a3348687aed17a81f58fc2955b9750890099af",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0x575d6c926b1d7148f30f01ca99a3348687aed17a81f58fc2955b9750890099af",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE",
+      "executionResult": "FINISHED_WITH_RETURN",
+      "sender": "0xa17004Abd606923a24Be135a6Ed61f1D5ccBb764",
+      "recipient": "0x851Ea55a8dA809b396C71C850A14d79eC36244b4",
+      "value": "0",
+      "leaderOnly": false,
+      "initialValidators": 5,
+      "createdAt": "2026-12-31T07:29:02.469110+00:00"
+    }
+  },
+  "steps": [
+    {
+      "key": "step-1-open_ring",
+      "actor": "owner",
+      "method": "open_ring",
+      "arguments": [
+        "[\"0x0f45E2683636b2D866c14209D786e0E41c414735\",\"0xa17004Abd606923a24Be135a6Ed61f1D5ccBb764\"]",
+        "[{\"slot\":\"Block printing workshop. All printing materials supplied.\",\"needs\":\"A ceramics workshop with clay included.\",\"rank\":[2,1]},{\"slot\":\"Ceramics workshop. Clay is included.\",\"needs\":\"A bookbinding workshop with paper included.\",\"rank\":[2]},{\"slot\":\"Bookbinding workshop. Paper included.\",\"needs\":\"A block printing workshop with printing materials supplied.\",\"rank\":[0]}]"
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0x851ea55a8da809b396c71c850a14d79ec36244b4",
+          "id": 0,
+          "members": [
+            "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+            "0x0f45e2683636b2d866c14209d786e0e41c414735",
+            "0xa17004abd606923a24be135a6ed61f1d5ccbb764"
+          ],
+          "owner": "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+          "peer": "0x0f45e2683636b2d866c14209d786e0e41c414735",
+          "roster": [
+            {
+              "needs": "A ceramics workshop with clay included.",
+              "rank": [
+                2,
+                1
+              ],
+              "slot": "Block printing workshop. All printing materials supplied."
+            },
+            {
+              "needs": "A bookbinding workshop with paper included.",
+              "rank": [
+                2
+              ],
+              "slot": "Ceramics workshop. Clay is included."
+            },
+            {
+              "needs": "A block printing workshop with printing materials supplied.",
+              "rank": [
+                0
+              ],
+              "slot": "Bookbinding workshop. Paper included."
+            }
+          ],
+          "schema": "SwapRing/1"
+        },
+        "ring_hash": "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+        "signed": [
+          0
+        ],
+        "status": "INVITING"
+      }
+    },
+    {
+      "key": "step-2-respond",
+      "actor": "peer",
+      "method": "respond",
+      "arguments": [
+        0,
+        "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+        true
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0x851ea55a8da809b396c71c850a14d79ec36244b4",
+          "id": 0,
+          "members": [
+            "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+            "0x0f45e2683636b2d866c14209d786e0e41c414735",
+            "0xa17004abd606923a24be135a6ed61f1d5ccbb764"
+          ],
+          "owner": "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+          "peer": "0x0f45e2683636b2d866c14209d786e0e41c414735",
+          "roster": [
+            {
+              "needs": "A ceramics workshop with clay included.",
+              "rank": [
+                2,
+                1
+              ],
+              "slot": "Block printing workshop. All printing materials supplied."
+            },
+            {
+              "needs": "A bookbinding workshop with paper included.",
+              "rank": [
+                2
+              ],
+              "slot": "Ceramics workshop. Clay is included."
+            },
+            {
+              "needs": "A block printing workshop with printing materials supplied.",
+              "rank": [
+                0
+              ],
+              "slot": "Bookbinding workshop. Paper included."
+            }
+          ],
+          "schema": "SwapRing/1"
+        },
+        "ring_hash": "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+        "signed": [
+          0,
+          1
+        ],
+        "status": "INVITING"
+      }
+    },
+    {
+      "key": "step-3-respond",
+      "actor": "guest",
+      "method": "respond",
+      "arguments": [
+        0,
+        "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+        true
+      ],
+      "readback": {
+        "locked": {
+          "chain": 61997,
+          "contract": "0x851ea55a8da809b396c71c850a14d79ec36244b4",
+          "id": 0,
+          "members": [
+            "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+            "0x0f45e2683636b2d866c14209d786e0e41c414735",
+            "0xa17004abd606923a24be135a6ed61f1d5ccbb764"
+          ],
+          "owner": "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+          "peer": "0x0f45e2683636b2d866c14209d786e0e41c414735",
+          "roster": [
+            {
+              "needs": "A ceramics workshop with clay included.",
+              "rank": [
+                2,
+                1
+              ],
+              "slot": "Block printing workshop. All printing materials supplied."
+            },
+            {
+              "needs": "A bookbinding workshop with paper included.",
+              "rank": [
+                2
+              ],
+              "slot": "Ceramics workshop. Clay is included."
+            },
+            {
+              "needs": "A block printing workshop with printing materials supplied.",
+              "rank": [
+                0
+              ],
+              "slot": "Bookbinding workshop. Paper included."
+            }
+          ],
+          "schema": "SwapRing/1"
+        },
+        "report": {
+          "ballot": {
+            "binding": "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+            "labels": {
+              "M0S1": "FIT",
+              "M0S2": "SKIP",
+              "M1S2": "FIT",
+              "M2S0": "FIT"
+            },
+            "prompt_bytes": 1001,
+            "prompt_sha256": "c69333405be04318c85b894939b5401acc8df5549ccc9a29fe706059023814e4"
+          },
+          "rounds": [
+            {
+              "choices": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  2
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "cycles": [
+                [
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            }
+          ],
+          "seats": [
+            1,
+            2,
+            0
+          ]
+        },
+        "result_hash": "a2e850523b20a8a7cc72612ad882a7d65320af6a527838058562dc7f0c31f6ac",
+        "ring_hash": "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+        "signed": [
+          0,
+          1,
+          2
+        ],
+        "status": "CLEARED"
+      }
+    }
+  ],
+  "checks": [
+    {
+      "method": "assignment",
+      "arguments": [
+        0,
+        "a2e850523b20a8a7cc72612ad882a7d65320af6a527838058562dc7f0c31f6ac",
+        "0x7F602F6D2BFbfe55C0d85761eD09b6CADb8e398a"
+      ],
+      "readback": {
+        "member": "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+        "original_index": 0,
+        "seat": 1,
+        "slot": "Ceramics workshop. Clay is included."
+      }
+    },
+    {
+      "method": "assignment",
+      "arguments": [
+        0,
+        "a2e850523b20a8a7cc72612ad882a7d65320af6a527838058562dc7f0c31f6ac",
+        "0x0f45E2683636b2D866c14209D786e0E41c414735"
+      ],
+      "readback": {
+        "member": "0x0f45e2683636b2d866c14209d786e0e41c414735",
+        "original_index": 1,
+        "seat": 2,
+        "slot": "Bookbinding workshop. Paper included."
+      }
+    },
+    {
+      "method": "assignment",
+      "arguments": [
+        0,
+        "a2e850523b20a8a7cc72612ad882a7d65320af6a527838058562dc7f0c31f6ac",
+        "0xa17004Abd606923a24Be135a6Ed61f1D5ccBb764"
+      ],
+      "readback": {
+        "member": "0xa17004abd606923a24be135a6ed61f1d5ccbb764",
+        "original_index": 2,
+        "seat": 0,
+        "slot": "Block printing workshop. All printing materials supplied."
+      }
+    }
+  ],
+  "state": "VERIFIED",
+  "actors": {
+    "owner": "0x7F602F6D2BFbfe55C0d85761eD09b6CADb8e398a",
+    "peer": "0x0f45E2683636b2D866c14209D786e0E41c414735",
+    "guest": "0xa17004Abd606923a24Be135a6Ed61f1D5ccBb764"
+  },
+  "contractAddress": "0x851Ea55a8dA809b396C71C850A14d79eC36244b4",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0x851Ea55a8dA809b396C71C850A14d79eC36244b4",
+  "deployedSourceRawSha256": "eeaa0f8634cf2b555bcc38849baf8f04b94d296015dc584d0f4bddcb817ff789",
+  "deployedSourceNormalizedSha256": "484e3936f122586a420eae27f1962f43f91841031d4a5292bb989ce3638e0273",
+  "sourceByteIdentical": true,
+  "matchingDeployedSource": true,
+  "testnetOnly": true,
+  "network": "GenLayer Studio Devnet",
+  "transactionValue": "0",
+  "view": "get_round",
+  "finalState": {
+    "locked": {
+      "chain": 61997,
+      "contract": "0x851ea55a8da809b396c71c850a14d79ec36244b4",
+      "id": 0,
+      "members": [
+        "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+        "0x0f45e2683636b2d866c14209d786e0e41c414735",
+        "0xa17004abd606923a24be135a6ed61f1d5ccbb764"
+      ],
+      "owner": "0x7f602f6d2bfbfe55c0d85761ed09b6cadb8e398a",
+      "peer": "0x0f45e2683636b2d866c14209d786e0e41c414735",
+      "roster": [
+        {
+          "needs": "A ceramics workshop with clay included.",
+          "rank": [
+            2,
+            1
+          ],
+          "slot": "Block printing workshop. All printing materials supplied."
+        },
+        {
+          "needs": "A bookbinding workshop with paper included.",
+          "rank": [
+            2
+          ],
+          "slot": "Ceramics workshop. Clay is included."
+        },
+        {
+          "needs": "A block printing workshop with printing materials supplied.",
+          "rank": [
+            0
+          ],
+          "slot": "Bookbinding workshop. Paper included."
+        }
+      ],
+      "schema": "SwapRing/1"
+    },
+    "report": {
+      "ballot": {
+        "binding": "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+        "labels": {
+          "M0S1": "FIT",
+          "M0S2": "SKIP",
+          "M1S2": "FIT",
+          "M2S0": "FIT"
+        },
+        "prompt_bytes": 1001,
+        "prompt_sha256": "c69333405be04318c85b894939b5401acc8df5549ccc9a29fe706059023814e4"
+      },
+      "rounds": [
+        {
+          "choices": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "cycles": [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        }
+      ],
+      "seats": [
+        1,
+        2,
+        0
+      ]
+    },
+    "result_hash": "a2e850523b20a8a7cc72612ad882a7d65320af6a527838058562dc7f0c31f6ac",
+    "ring_hash": "104a0408c921548e9c4ce191b92815d2a4e641027fa17c65d6093e9067c0b51a",
+    "signed": [
+      0,
+      1,
+      2
+    ],
+    "status": "CLEARED"
+  },
+  "demo": "Public synthetic case 0. Contract calls use only the listed inputs. Consensus labels and states were read from Studio.",
+  "basicPathSuccessful": true,
+  "verifiedAt": "2026-12-31T07:30:16.394Z"
+}

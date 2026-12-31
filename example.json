@@ -1,0 +1,98 @@
+{
+  "contract": "SwapRing",
+  "view": "get_round",
+  "scenario": "A printmaker wants ceramics, a potter wants bookbinding and a bookbinder wants printing. No two-person trade works.",
+  "inputs": {
+    "roster": [
+      {
+        "slot": "Block printing workshop. All printing materials supplied.",
+        "needs": "A ceramics workshop with clay included.",
+        "rank": [
+          2,
+          1
+        ]
+      },
+      {
+        "slot": "Ceramics workshop. Clay is included.",
+        "needs": "A bookbinding workshop with paper included.",
+        "rank": [
+          2
+        ]
+      },
+      {
+        "slot": "Bookbinding workshop. Paper included.",
+        "needs": "A block printing workshop with printing materials supplied.",
+        "rank": [
+          0
+        ]
+      }
+    ]
+  },
+  "labels": {
+    "M0S1": "FIT",
+    "M0S2": "SKIP",
+    "M1S2": "FIT",
+    "M2S0": "FIT"
+  },
+  "steps": [
+    {
+      "actor": "owner",
+      "method": "open_ring",
+      "args": [
+        "$peers",
+        ":roster"
+      ],
+      "expect": {
+        "status": "INVITING",
+        "signed": [
+          0
+        ]
+      }
+    },
+    {
+      "actor": "peer",
+      "method": "respond",
+      "args": [
+        0,
+        "@ring_hash",
+        true
+      ],
+      "expect": {
+        "status": "INVITING",
+        "signed": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "actor": "guest",
+      "method": "respond",
+      "args": [
+        0,
+        "@ring_hash",
+        true
+      ],
+      "expect": {
+        "status": "CLEARED",
+        "signed": [
+          0,
+          1,
+          2
+        ],
+        "report.seats": [
+          1,
+          2,
+          0
+        ],
+        "report.rounds.0.cycles": [
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      }
+    }
+  ]
+}

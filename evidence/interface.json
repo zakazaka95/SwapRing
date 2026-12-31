@@ -1,0 +1,82 @@
+{
+  "contract": "SwapRing",
+  "interface": {
+    "ctor": {
+      "kwparams": {},
+      "params": []
+    },
+    "methods": {
+      "assignment": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "result_hash",
+            "string"
+          ],
+          [
+            "member",
+            "string"
+          ]
+        ],
+        "readonly": true,
+        "ret": "dict"
+      },
+      "get_round": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ]
+        ],
+        "readonly": true,
+        "ret": "dict"
+      },
+      "open_ring": {
+        "kwparams": {},
+        "params": [
+          [
+            "peers_json",
+            "string"
+          ],
+          [
+            "roster_json",
+            "string"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "int"
+      },
+      "respond": {
+        "kwparams": {},
+        "params": [
+          [
+            "i",
+            "int"
+          ],
+          [
+            "ring_hash",
+            "string"
+          ],
+          [
+            "accept",
+            "bool"
+          ]
+        ],
+        "payable": false,
+        "readonly": false,
+        "ret": "string"
+      }
+    }
+  },
+  "scope": "Local SDK schema and return serialization checks",
+  "verified_views": [
+    "assignment",
+    "get_round"
+  ]
+}

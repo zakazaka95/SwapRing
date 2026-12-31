@@ -1,0 +1,25 @@
+{
+  "checks": [
+    "constructor and storage",
+    "return and readback equality for every write",
+    "wrong actor rejected without mutation",
+    "callback serialization",
+    "captured validator accepts matching evidence",
+    "altered binding rejected",
+    "failed leader rejected",
+    "incomplete validator evidence rejected"
+  ],
+  "contract": "SwapRing",
+  "fixture_sha256": "65360dd199a4501c247a2c33fe353dba6f9f5d9e427aff73a64a93de1a263b7a",
+  "genlayer_test": "0.30.2",
+  "runner_header": "# { \"Depends\": \"py-genlayer:kzybg95x1gn21dw72m7hyg0maaap04n4nx55j9yt6fkdqxtz6bz0\" }",
+  "runner_release": "v0.6.0-rc20",
+  "scope": "Offline GenLayer Direct Mode. Controlled classifications, no chain transactions.",
+  "source_sha256": "eeaa0f8634cf2b555bcc38849baf8f04b94d296015dc584d0f4bddcb817ff789",
+  "status": "CLEARED",
+  "steps": [
+    "open_ring",
+    "respond",
+    "respond"
+  ]
+}
